@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Резюме Егора Каплина — C# / .NET Backend Developer">
+<meta name="description" content="Резюме Егора Каплина — Middle C# / .NET Backend Developer">
 <meta name="author" content="Egor Kaplin">
 <title>Егор Каплин — Резюме</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,6 +72,8 @@
   .proj li::before{content:"›";position:absolute;left:0;top:0;font-family:var(--mono);font-weight:700;color:var(--pass);background:var(--pass-soft);border-radius:5px;width:18px;height:18px;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:3px}
   .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
   .stack .chip{background:var(--pass-soft);border-color:transparent;color:#1E6B48}
+  .repo{font-family:var(--mono);font-size:13px;color:#1E6B48;text-decoration:none;border-bottom:1px dashed rgba(30,107,72,.4);display:inline-block;margin:-6px 0 14px}
+  .repo:hover,.repo:focus-visible{border-color:#1E6B48}
 
   @media(max-width:900px){
     .wrap{grid-template-columns:1fr}
@@ -97,7 +99,7 @@
     <div>
       <div class="avatar">ЕК</div>
       <h1>Егор Каплин</h1>
-      <div class="role">C# / .NET BACKEND DEVELOPER</div>
+      <div class="role">MIDDLE C# / .NET BACKEND DEVELOPER</div>
     </div>
 
     <div class="contacts">
@@ -114,22 +116,19 @@
         <div class="chips"><span class="chip">C#</span><span class="chip">SQL</span></div></div>
 
       <div class="skill-group"><div class="g">.NET / Backend</div>
-        <div class="chips"><span class="chip">.NET 8</span><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">Entity Framework Core</span><span class="chip">JWT Auth</span><span class="chip">Hangfire</span></div></div>
+        <div class="chips"><span class="chip">.NET 8–10</span><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">Minimal API</span><span class="chip">JWT</span><span class="chip">Hangfire</span><span class="chip">async/await</span></div></div>
 
       <div class="skill-group"><div class="g">Базы данных</div>
-        <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Dapper</span><span class="chip">оптимизация SQL-запросов</span></div></div>
+        <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">EF Core</span><span class="chip">Dapper</span><span class="chip">полнотекстовый поиск</span></div></div>
 
-      <div class="skill-group"><div class="g">Архитектура и проектирование</div>
-        <div class="chips"><span class="chip">SOLID</span><span class="chip">DDD</span><span class="chip">Clean Architecture</span><span class="chip">Repository</span><span class="chip">Unit of Work</span><span class="chip">MVC / MVP / MVVM</span><span class="chip">Паттерны GoF</span></div></div>
+      <div class="skill-group"><div class="g">Архитектура</div>
+        <div class="chips"><span class="chip">SOLID</span><span class="chip">Clean Architecture</span><span class="chip">Repository / Unit of Work</span></div></div>
 
-      <div class="skill-group"><div class="g">Инженерные навыки</div>
-        <div class="chips"><span class="chip">многопоточность</span><span class="chip">async/await</span><span class="chip base">оптимизация производительности · базово</span><span class="chip base">рефакторинг legacy · базово</span><span class="chip base">клиент-серверное взаимодействие · базово</span></div></div>
-
-      <div class="skill-group"><div class="g">Инфраструктура и инструменты</div>
-        <div class="chips"><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitLab CI</span><span class="chip base">Apache Kafka · базово</span><span class="chip base">Kubernetes · базово</span></div></div>
+      <div class="skill-group"><div class="g">Инструменты</div>
+        <div class="chips"><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitLab CI</span></div></div>
 
       <div class="skill-group"><div class="g">Тестирование</div>
-        <div class="chips"><span class="chip">unit-тесты</span><span class="chip">NUnit</span><span class="chip">Playwright</span></div></div>
+        <div class="chips"><span class="chip">NUnit</span><span class="chip">Playwright</span></div></div>
     </div>
 
     <div class="side-section">
@@ -152,7 +151,8 @@
 
     <section>
       <h2>О себе</h2>
-      <p class="about">C#/.NET-разработчик с опытом коммерческой разработки backend-приложений на ASP.NET Core. Проектирую REST API и серверную архитектуру, работаю с PostgreSQL через Entity Framework Core и Dapper, оптимизирую запросы. Опираюсь на SOLID и Clean Architecture, применяю Repository и Unit of Work, настраиваю аутентификацию на JWT. Есть опыт разработки движка на C#: алгоритмы, внутренние структуры данных и рефакторинг производительно-критичных участков. Пишу unit-тесты и участвую в code review.</p>
+      <p class="about">Backend-разработчик на C#/.NET, около трёх лет коммерческой разработки. Последнее место — DEX: сервис сбора и агрегации данных о компаниях из открытых реестров, интеграции с внешними источниками, фоновое обновление данных и оптимизация работы с PostgreSQL.</p>
+      <p class="about" style="margin-top:12px">В 2026 году разрабатываю собственный проект QualityDataAnalysis — систему мониторинга деловых СМИ и проверки контрагентов на .NET 10 с полнотекстовым поиском в PostgreSQL и сбором публикаций из RSS и Telegram. Ищу позицию Middle backend-разработчика.</p>
     </section>
 
     <section>
@@ -162,42 +162,38 @@
   <div class="proj-head"><h3>Backend-разработчик</h3><span class="date">08.2024 — 12.2025</span></div>
   <p class="company">DEX</p>
   <ul>
-    <li>Разрабатывал серверную часть сервиса сбора и агрегации данных о компаниях из внешних источников и открытых реестров</li>
-    <li>Реализовывал API для поиска, выдачи карточек организаций и выгрузки данных смежным сервисам</li>
-    <li>Работал с интеграциями: получение данных из внешних систем, их нормализация, валидация и приведение к единой модели хранения</li>
-    <li>Разрабатывал фоновые процессы регулярного обновления данных и отслеживания изменений</li>
-    <li>Оптимизировал производительность: работа с базой данных, кеширование, обработка больших объёмов данных</li>
-    <li>Рефакторил legacy-код, анализировал причины дефектов и повышал стабильность сервиса</li>
-    <li>Готовил техническую документацию и участвовал в code review</li>
+    <li>Сервис собирает данные о компаниях из открытых реестров и внешних API, хранит их в единой модели и отдаёт смежным сервисам</li>
+    <li>Писал API поиска организаций, выдачи карточки компании и выгрузки данных для смежных сервисов</li>
+    <li>Делал интеграции с внешними источниками: загрузка, нормализация и валидация данных, приведение к единой модели в PostgreSQL</li>
+    <li>Разрабатывал фоновые задачи регулярного обновления данных и отслеживания изменений в карточках компаний</li>
+    <li>Ускорял медленные места: запросы к PostgreSQL, кеширование ответов, обработка больших объёмов данных</li>
+    <li>Рефакторил legacy-код и разбирал причины дефектов, участвовал в code review</li>
   </ul>
-  <div class="stack"><span class="chip">C#</span><span class="chip">.NET</span><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">Multithreading</span><span class="chip">Performance Optimization</span><span class="chip">Code Refactoring</span><span class="chip">Git</span></div>
+  <div class="stack"><span class="chip">C#</span><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">многопоточность</span><span class="chip">Git</span></div>
 </article>
 
       <article class="proj">
         <div class="proj-head"><h3>C# / ASP.NET Core Developer</h3><span class="date">02.2024 — 07.2024</span></div>
         <p class="company">Ассоциация ИТ-компаний</p>
         <ul>
-          <li>Разрабатывал и сопровождал backend-приложения на ASP.NET Core</li>
-          <li>Проектировал REST API и развивал серверную архитектуру</li>
-          <li>Работал с PostgreSQL, Entity Framework Core и Dapper, оптимизировал SQL-запросы</li>
-          <li>Разрабатывал бизнес-логику, внедрял Dependency Injection и строил модульную архитектуру приложения</li>
-          <li>Настраивал аутентификацию и авторизацию на основе JWT</li>
-          <li>Писал unit-тесты, участвовал в code review, рефакторил и сопровождал существующую кодовую базу</li>
+          <li>Разрабатывал и сопровождал backend-сервисы на ASP.NET Core, добавлял новые методы REST API</li>
+          <li>Работал с PostgreSQL через EF Core и Dapper, переписывал медленные SQL-запросы</li>
+          <li>Реализовал аутентификацию и авторизацию на JWT</li>
+          <li>Писал unit-тесты на бизнес-логику, участвовал в code review</li>
         </ul>
-<div class="stack"><span class="chip">C#</span><span class="chip">.NET</span><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">EF Core</span><span class="chip">SQL</span><span class="chip">SOLID</span></div>      </article>
+        <div class="stack"><span class="chip">C#</span><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">EF Core</span><span class="chip">Dapper</span><span class="chip">JWT</span><span class="chip">NUnit</span></div>
+      </article>
 
       <article class="proj">
-        <div class="proj-head"><h3>C# / ASP.NET Core Developer</h3><span class="date">01.2023 — 01.2024</span></div>
+        <div class="proj-head"><h3>Junior C# Developer</h3><span class="date">01.2023 — 01.2024</span></div>
         <p class="company">TirScript</p>
         <ul>
-          <li>Изучал и применял C# и платформу .NET при разработке небольших backend-компонентов</li>
-          <li>Разрабатывал простые API-методы на ASP.NET Core и работал с HTTP-запросами</li>
-          <li>Работал с PostgreSQL: создавал таблицы, писал SQL-запросы и выполнял базовые операции с данными</li>
-          <li>Использовал Entity Framework Core для работы с базой данных и создания моделей</li>
-          <li>Реализовывал простую бизнес-логику и разбирался в структуре многослойных приложений</li>
-          <li>Исправлял ошибки, проводил рефакторинг существующего кода и постепенно осваивал принципы SOLID</li>
+          <li>Разрабатывал небольшие backend-компоненты и методы API на ASP.NET Core</li>
+          <li>Проектировал таблицы и писал SQL-запросы в PostgreSQL, описывал модели в EF Core</li>
+          <li>Реализовывал бизнес-логику в многослойном приложении</li>
+          <li>Исправлял ошибки и рефакторил существующий код</li>
         </ul>
-        <div class="stack"><span class="chip">ASP.NET Core</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">EF Core</span><span class="chip">Dapper</span><span class="chip">JWT</span><span class="chip">unit-тесты</span></div>
+        <div class="stack"><span class="chip">C#</span><span class="chip">ASP.NET Core</span><span class="chip">PostgreSQL</span><span class="chip">EF Core</span><span class="chip">SQL</span></div>
       </article>
     </section>
 
@@ -205,8 +201,9 @@
       <h2>Пет-проекты</h2>
 
       <article class="proj">
-        <div class="proj-head"><h3>QualityDataAnalysis</h3><span class="date">2026</span></div>
+        <div class="proj-head"><h3>QualityDataAnalysis</h3><span class="date">2026 — н.в.</span></div>
         <p class="sub">Система мониторинга деловых СМИ и проверки контрагентов</p>
+        <a class="repo" href="https://github.com/QualityKillom/QualityDataAnalysis" target="_blank" rel="noopener">Код на GitHub →</a>
         <ul>
           <li>Спроектировал решение по Clean Architecture на .NET 10: Domain, Infrastructure, Web, Api, Test и настольное приложение на WPF</li>
           <li>Разработал веб-приложение на Blazor Server: живой поиск по изданиям, темы мониторинга, справочник компаний и аналитика с графиками на SVG</li>
@@ -222,6 +219,7 @@
       <article class="proj">
         <div class="proj-head"><h3>QualityGoods</h3><span class="date">2025 — 2026</span></div>
         <p class="sub">Веб-приложение для мониторинга и сравнения цен на комплектующие ПК</p>
+        <a class="repo" href="https://github.com/QualityKillom/Scrapper" target="_blank" rel="noopener">Код на GitHub →</a>
         <ul>
           <li>Разработал full-stack приложение на ASP.NET Core 8 MVC + PostgreSQL (Entity Framework Core)</li>
           <li>Реализовал модуль веб-скрапинга (AngleSharp) с двухфазным сбором данных: парсинг ссылок и характеристик товаров</li>
@@ -233,19 +231,6 @@
         <div class="stack"><span class="chip">ASP.NET Core 8</span><span class="chip">PostgreSQL</span><span class="chip">EF Core</span><span class="chip">AngleSharp</span><span class="chip">OAuth 2.0</span><span class="chip">Playwright</span><span class="chip">NUnit</span></div>
       </article>
 
-      <article class="proj">
-        <div class="proj-head"><h3>Plinko</h3><span class="date">2024 — 2025</span></div>
-        <p class="sub">Аркадная казуальная игра на Unity с системой ставок и выигрышей</p>
-        <ul>
-          <li>Разработал систему управления ставками и балансом игрока (GameManager)</li>
-          <li>Реализовал динамическое создание игрового поля и слотов с множителями (0.5x — 5.6x)</li>
-          <li>Настроил механику спавна шариков с проверкой ставки перед запуском</li>
-          <li>Реализовал обработку попадания шарика в слот и автоматическое начисление выигрыша</li>
-          <li>Добавил визуальное отображение множителей на слотах и градиентную раскраску</li>
-          <li>Интегрировал UI-кнопки и TextMeshPro для удобного интерфейса</li>
-        </ul>
-        <div class="stack"><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Rigidbody2D</span><span class="chip">TextMeshPro</span></div>
-      </article>
     </section>
   </main>
 </div>
